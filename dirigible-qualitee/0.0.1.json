@@ -1,0 +1,30 @@
+{
+  "format": "dirigible-hashes-v1",
+  "slug": "dirigible-qualitee",
+  "version": "0.0.1",
+  "repo": "DirigibleStudio/dirigible-qualitee",
+  "tag": "0.0.1",
+  "commit": "d2d0bacb68ad302fb062256b47abfa580708bc76",
+  "published_at": "2026-11-30T18:29:31Z",
+  "tree": "445e0cb2bbea2686a40a0af4218d63d731f6b3fdbcc8ff002634f1a0d0f71a8c",
+  "files": {
+    "dirigible-qualitee.php": "bf34fddf8e3d893904439968058a815155a7501e2e5442ef7d8cd1c364d13865",
+    "src/boot.php": "d1457213d4d41f359686d8a533aac3a1236968aeba0e6bdefa9bb590e0cdb8e2",
+    "src/category-headline.php": "da0777578f1b51462bb0f8957fdb4f2f099edf5fba52f568272575b18730221c",
+    "src/coming-soon-look.php": "53139c7a1ea50b04888f6e90b195e515504806d8b7ef07bd92864c17f78297be",
+    "src/korona/includes/class-qks-admin.php": "61c90b1ec430128d67a5742b5568cbb6deb2667f68f11429047babd5250759dc",
+    "src/korona/includes/class-qks-api.php": "e13ba2cf55b16d6ecde3abf4204b5aa32de6c35d32440bda802d9bd326854f9b",
+    "src/korona/includes/class-qks-log.php": "30122adb24726a5d751eb367e467a75eea8575ddfed398512a85364d47bfa126",
+    "src/korona/includes/class-qks-settings.php": "0dbbcc0d17f5efe43b1b04cdd36524d094f71f21d908a7c6b74e3d85111230d0",
+    "src/korona/includes/class-qks-sync-in.php": "71a46adab37986f6e27b4adf0f038a3644d11b46b9ed245d506238a1090df1ea",
+    "src/korona/includes/class-qks-sync-out.php": "f34a094186fdd090e1d783c0dba61222e58a2f7c0e4fa4a73c8cc8c44cfebeae",
+    "src/korona/korona.php": "7af78b535b6aa8ccfcb131fe0e20bcf806ca66b40c85f01f0a33c6525bee09c7",
+    "src/rx.php": "9d0b8ff82abfde1459059a3c4bf500a19cfe52b3158a9a6f611792f2ac32f41d",
+    "src/upgrade/coming-soon.php": "d0ca2a30d907bb98134f0a7b3bd0a43b9fe638cd36738969cc4da0f5cb44f13e",
+    "src/upgrade/feed.php": "2e6a0a550dc532e89ebcaaf5628295a5d5deaf01d333e370c8a9949e70e0adfe",
+    "src/upgrade/swatches.php": "6b738a9f64dfe5c7d5ffa12e642f2cdea2588139c59d01f6b4f3fe47cd6461a5",
+    "src/upgrade/upgrade.php": "f3ff4df441bca4d98f4f6d8bbfdeaf8cf56d87f2597f5a362f2323b2fd98de3f",
+    "src/upgrade/upsells.php": "3cbae0c59440793a7656e535650214c933724daf2a942f8691bde75eac188649",
+    "src/welcome-code.php": "9b049e7e7c4a842f6cab8c3713c8de46887e3432700710e0c580f79032a4d3d3"
+  }
+}
