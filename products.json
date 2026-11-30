@@ -194,6 +194,12 @@
       "main": "dirigible-publications.php"
     },
     {
+      "repo": "dirigible-qualitee",
+      "slug": "dirigible-qualitee",
+      "type": "plugin",
+      "main": "dirigible-qualitee.php"
+    },
+    {
       "repo": "dirigible-recipes",
       "slug": "dirigible-recipes",
       "type": "plugin",
