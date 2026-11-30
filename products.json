@@ -176,6 +176,12 @@
       "main": "dirigible-people.php"
     },
     {
+      "repo": "dirigible-pharmacy",
+      "slug": "dirigible-pharmacy",
+      "type": "plugin",
+      "main": "dirigible-pharmacy.php"
+    },
+    {
       "repo": "dirigible-portfolio",
       "slug": "dirigible-portfolio",
       "type": "plugin",
