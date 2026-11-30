@@ -1,0 +1,30 @@
+{
+  "format": "dirigible-hashes-v1",
+  "slug": "dirigible-pharmacy",
+  "version": "0.0.2",
+  "repo": "DirigibleStudio/dirigible-pharmacy",
+  "tag": "0.0.2",
+  "commit": "c34feb446024b2f56bb13ae0a8320c16d0eece8f",
+  "published_at": "2026-11-30T22:10:42Z",
+  "tree": "5629ead3d4b764574c573ab6c71af753b3d6989382a72cf7e1ce278479b21a2c",
+  "files": {
+    "dirigible-pharmacy.php": "96ea55717a5afb16960a37e6a85f73de0b82052680ecf670a0278ea8ff48e8ef",
+    "src/boot.php": "c1be545fe2cb4b5a46a13acc7c75a41e9bf543e378172d887a8d07160f11f265",
+    "src/korona/includes/class-qks-admin.php": "b9a7cfa93b8634b46d6a7c6ccad0b6b1d8e841957e6206353b433ee257cbfaf1",
+    "src/korona/includes/class-qks-api.php": "7f1912957b7d43355fe591943b7b97720f504170b601538f88455c27117ed907",
+    "src/korona/includes/class-qks-log.php": "30122adb24726a5d751eb367e467a75eea8575ddfed398512a85364d47bfa126",
+    "src/korona/includes/class-qks-settings.php": "4c968b006360cbfb9104bf521e268d3e8cb1362806d681d7b14eee92ce033848",
+    "src/korona/includes/class-qks-sync-in.php": "71a46adab37986f6e27b4adf0f038a3644d11b46b9ed245d506238a1090df1ea",
+    "src/korona/includes/class-qks-sync-out.php": "f34a094186fdd090e1d783c0dba61222e58a2f7c0e4fa4a73c8cc8c44cfebeae",
+    "src/korona/korona.php": "8a845b61186945657f4e4308232d38b141f80dd6d7211c01769998e6385c4f4e",
+    "src/price-lookup/assets/qpl.css": "1a7ac48dca5ad5d6873ff3d5a8337b285ae08b16c05100e64d7188787cce7d89",
+    "src/price-lookup/assets/qpl.js": "30555942f8b6523eedaec10c1045c6a58b562a08924b18984c56dda92bfaf1c1",
+    "src/price-lookup/includes/brand-map.php": "41a24207008d9c44a7399ae4720d6ecca9bc3cdf71df2260fc2877321c03227f",
+    "src/price-lookup/includes/class-qpl-admin.php": "72e41c49aa0f6f1bd0b7fafcb41e7f9127316c6102dae6f042d7bfb385a45a08",
+    "src/price-lookup/includes/class-qpl-frontend.php": "25bff7521bce41c751e70261c72d52387d18fe4082aa76dccb6f7bf8228fdab9",
+    "src/price-lookup/includes/class-qpl-parser.php": "6821f403be1d02a4b363bacd2dbfc5bbba59ab2787e02eb847bce1fac06bfef4",
+    "src/price-lookup/includes/class-qpl-sync.php": "6136e3a75c285e1a378e23aef8ddc4658caf13d49f6335fbce0e546cbc53cfed",
+    "src/price-lookup/price-lookup.php": "a7993eab122f6f75ed7d8257b56985cfb9101df4d64d367ba26bbfd58d5af1b5",
+    "src/rx.php": "686c120d45db3f9e7f91e6c7589be87d68a2c07141449f5159105a33019ac295"
+  }
+}
