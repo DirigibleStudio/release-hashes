@@ -1,0 +1,25 @@
+{
+  "format": "dirigible-hashes-v1",
+  "slug": "dirigible-crosspost",
+  "version": "0.0.21",
+  "repo": "DirigibleStudio/dirigible-crosspost",
+  "tag": "0.0.21",
+  "commit": "8bf95551eab346b0938f12aa29515a31cc657ffb",
+  "published_at": "2026-12-02T23:04:52Z",
+  "tree": "45fd366f5d26ec5da8e4886fa60ce64ef250b50bada523b393c10abe2655674f",
+  "files": {
+    "assets/editor.js": "3ffb54be7c4833ae11b9f24446e94a76d684da72cfa6c9616ea0ad148ccb1ba0",
+    "dirigible-crosspost.php": "196d65b6b7e3cb72be11f62cd86267a2fc5b79f6dda9221695e87c41a4c01111",
+    "src/DirigibleCrosspost.php": "6d9659d77653c613bd34615feaf182385b3daacb31a12609c331a48e23a3c8a7",
+    "src/Doctor.php": "85d16e1f9a1610f7be4e352bd697c42709ba050de87905a0bd54523a430bd51e",
+    "src/Editor.php": "a5e578fa924d89367f9ec981b4ea7bb02d10dfd9ab9a74e2cb9ff059c34151aa",
+    "src/ForeignImages.php": "19bce74610287d40aa367f9ff9b70a480b3380c580f3f50957fa4e10f3d99ff5",
+    "src/Media.php": "b0d4a70e39bc6d27b137d8bede21115483eda73d975ba2ce392c9ebcbd7c22d6",
+    "src/Migrate.php": "c8065ecd14176cc3fe9ea1f7a232d6a0b1345395bc4eca18446d4dae016dcf56",
+    "src/Receiver.php": "b2fd32fbbcfe21eaaa344db0b2b108fe7190ee54d2cc335e5797331aa7dc9b06",
+    "src/SettingsPage.php": "1e0ea0e41f5e78d6f9ba789fdaef9431e27cb42139b7b2bb23b4178d43dc8e04",
+    "src/Source.php": "5aeae9ba659737768af92d7fc3097976aa46551018674c9634b9ed4f5f144966",
+    "src/cli.php": "14d6c5ccad57647fe5bb9990f439312d280dc0fbfbfc6540a4f3c24a385b75cc",
+    "src/settings.json": "ae2486a73dd02a5439a872c4136b87d8df02f2a66b17ce19644be438f72124c3"
+  }
+}
