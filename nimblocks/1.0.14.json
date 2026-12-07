@@ -1,0 +1,24 @@
+{
+  "format": "dirigible-hashes-v1",
+  "slug": "nimblocks",
+  "version": "1.0.14",
+  "repo": "DirigibleStudio/nimblocks",
+  "tag": "1.0.14",
+  "commit": "620539bcd3d090f282781dc11ace4a39c075d14a",
+  "published_at": "2026-12-07T16:41:04Z",
+  "tree": "3a88307fa7340e22b4f3a3c7ec46dcced53d2081115b7e0c9b111ca6cbd3c150",
+  "files": {
+    "blocks-upgrade-hash.php": "bb882ee1c4ae297ef901ea15c93e67f28b70c693a05c7d6cdcd98a64fbce8a7e",
+    "blocks-upgrade-hashes.php": "8ded5693d51808c9914fa4a3771cecdbb416d11b310397f88b02ed3474770a1f",
+    "build/blocks-manifest.php": "d6290b5d26461dac7d39111058de09af0e475659a6d64e9874002906743f9bda",
+    "build/nim-title/block.json": "b71bd3e7a2c98205d1c53c66e7bb45ea8099d05477251a2d81a4d060564b4c06",
+    "build/nim-title/index.asset.php": "1353cf38b53d28d0f52bd096b373a95bf5fe8ccaf76a50bb6248aa4676814ca6",
+    "build/nim-title/index.js": "a7e193d10c9f968e96d6580ca7c62b590253c05e48f83de964f63c7892e6c869",
+    "build/nim-title/style-index.css": "9637cb608fc88d78f386deca3f1e44f5acd4ea24a61380614d6497de9a787e88",
+    "build/nim-title/view.asset.php": "ed78affd3fb8fb617f8c4a2126e2c1186116c1fc1b29ffefbd764a9fda8e4b83",
+    "build/nim-title/view.js": "688379f6f8fd967363bc2e59a31f921d78f46d7023e3a245862af20a73630cff",
+    "icon.svg": "ae4e29c3cb256b667de59a1ed772ff92e51199559e8df024e2e4b13912c6e58f",
+    "nimblocks.php": "d76c775e17912f2d2a89079d0dd53a1b5dfd782742cc5e8253cd2d92907446de",
+    "src/NimBlocks.php": "a7e6cb8946be335ff3c7ea92d4fbd905ae4effd37ffbfc47bf4e69f329935232"
+  }
+}
