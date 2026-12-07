@@ -188,6 +188,12 @@
       "main": "dirigible-portfolio.php"
     },
     {
+      "repo": "dirigible-properties",
+      "slug": "dirigible-properties",
+      "type": "plugin",
+      "main": "dirigible-properties.php"
+    },
+    {
       "repo": "dirigible-products",
       "slug": "dirigible-products",
       "type": "plugin",
