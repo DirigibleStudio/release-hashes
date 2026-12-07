@@ -1,0 +1,28 @@
+{
+  "format": "dirigible-hashes-v1",
+  "slug": "dirigible-properties",
+  "version": "0.0.1",
+  "repo": "DirigibleStudio/dirigible-properties",
+  "tag": "0.0.1",
+  "commit": "2cd8813fd10864cd002be06a752c3c5c83412299",
+  "published_at": "2026-12-07T23:25:47Z",
+  "tree": "01b5d745689784541c23a9b88ec8ad795c78c5610078e9d18609ebd7ce12080f",
+  "files": {
+    "blocks-upgrade-hash.php": "5912ef620f0f1fe8739b05bd0a29625e91170fbb13442669624eb7cc89413c06",
+    "blocks-upgrade-hashes.php": "a3dcdc5f247f81c7fcbddae74c5704a2ac33e8be23eeea978c48ae1cf30e4e7a",
+    "build/blocks-manifest.php": "a142ea77400a5b9efd0e2ea9cbc5ea6ea31e42dee8984c85844fa4dcb176b8dc",
+    "build/virtual-tours/block.json": "1e900de198f64451c6e77b571edfb25358689efd103da5896074399aba03a615",
+    "build/virtual-tours/index.asset.php": "583c47dbc03997a3a698fadff06ea7fb19f6ae0c5a044ab10c1a3ab1b192b8e6",
+    "build/virtual-tours/index.js": "90043b272abf74a7f63b9db45ef70974e564816e2cc2516194499a69d4681e27",
+    "build/virtual-tours/render.php": "e293a2635ec853d66eb6c24395062b983e2f824ee252e493428ade72e3994ecd",
+    "build/virtual-tours/style-index.css": "c7474fcce58164adbea788cd9e334d86309686b0bf1947e93784c0ec2db00694",
+    "build/virtual-tours/view.asset.php": "2c83e5ca8bd98b779c36f1d3178d2238793a1b23a878248ef698453253dcad90",
+    "build/virtual-tours/view.js": "d0078747867e06b0096fdf6a499ecc91cb522e1d03942d6e8f53b9af371ec9ce",
+    "dirigible-properties.php": "963413c3702258b1fa32d9e0ec47e30df4a144cb99df5ed3b89f6f662e90c1d1",
+    "icon.svg": "965e9b5bb99e38eead4d0adaed20c322ea3e54859dfe54c2619f9c72e12108fc",
+    "src/DirigibleProperties.php": "e15ffffe51fd25564593114a91c6fa5f560fec08da885da256871aa744316b31",
+    "src/admin/import-portfolio.php": "a875dff63ebb5fa5a36e91e6611e831934bf1f6c761edfa8125f488bc2fca341",
+    "src/admin/tour-fields.php": "72985cf2e8172be64516aed8e13b087abf85c06bb43e03b328613a261feb89a2",
+    "src/tours.php": "f399631c6e085b5b0c901ee0644f0c94215f9489852eddeb489cc5e8fe16d11c"
+  }
+}
