@@ -266,6 +266,12 @@
       "main": "dirigible-swag.php"
     },
     {
+      "repo": "dirigible-websites",
+      "slug": "dirigible-websites",
+      "type": "plugin",
+      "main": "dirigible-websites.php"
+    },
+    {
       "repo": "ds-babcock",
       "slug": "ds-babcock",
       "type": "plugin",
