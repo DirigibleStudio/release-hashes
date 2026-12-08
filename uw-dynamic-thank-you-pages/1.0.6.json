@@ -1,0 +1,22 @@
+{
+  "format": "dirigible-hashes-v1",
+  "slug": "uw-dynamic-thank-you-pages",
+  "version": "1.0.6",
+  "repo": "DirigibleStudio/uw-dynamic-thank-you-pages",
+  "tag": "1.0.6",
+  "commit": "c0d396e5bc389f14bee38644e11363ad8a312aa6",
+  "published_at": "2026-12-08T00:35:32Z",
+  "tree": "807acf44d810e66c0da48524c586386c276110d9f72ec5a803a99c77fa627b8b",
+  "files": {
+    "CHANGELOG.md": "1de8b894dea94922bda40a1b074d11dc3745b918b6b6a708fdbcee65f6be6c33",
+    "README.md": "ae0d72ade8214d43df9ac2c4e57a37cc0fd3217caa1b7ee786c2fd407c3a0967",
+    "readme.txt": "8b1859bc3795503b3e3e25d11c13989696541fcf828427c461cb06fb756c1ea3",
+    "src/UWDynamicThankYouPages.php": "4788d3aa94f230ff7f8bf035f6214923e4c7c33584735a56d46603e0c30b6d5c",
+    "src/UWThankYouQualification.php": "3f678b231780fccaefef10c7c2e76d3d4df514e18bb087e12d54c6dc7a8c391c",
+    "src/ajax.php": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/blocks/dynamic-deadline.php": "66953bba9047196257e1a7b0da79eeac61d3397779bf649846aebc957cfe9a6a",
+    "src/blocks/dynamic-faq-display.php": "b373889f0aa786925d0323bb1a9996bcbf31684c2e06f89ee03956899956ee43",
+    "src/editor.js": "5a5648fd8053bf41b97b932fdafc96511220e62f6ceb90ace0f0062c36512d17",
+    "uw-dynamic-thank-you-pages.php": "a20ed75d5b3bd5495db428775f7dbec27e7651f73a4b4a1b68b3b1c4feff7f4e"
+  }
+}
