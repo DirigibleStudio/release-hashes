@@ -1,0 +1,31 @@
+{
+  "format": "dirigible-hashes-v1",
+  "slug": "dirigible-properties",
+  "version": "0.0.4",
+  "repo": "DirigibleStudio/dirigible-properties",
+  "tag": "0.0.4",
+  "commit": "d4f0f1e3c445c29eedac948dd920a85b1104aa8c",
+  "published_at": "2026-12-08T02:49:25Z",
+  "tree": "19071da940d731bd88a102dac36ce6d1cd55c98b29d26bcc14f848d86c01d91c",
+  "files": {
+    "blocks-upgrade-hash.php": "bfcbff52b52d9a2cd5c99cbe87323572ac378fa26c9482ac0706b2c3646ed5e6",
+    "blocks-upgrade-hashes.php": "922d2c2a877bf3922adaf6c81c552cdf32cf2edd131bacfaac0119d684af6344",
+    "build/blocks-manifest.php": "76ca65cedbb0b8f76ba44475f0ede5d330eb020d9813c189e54753bae628b8f5",
+    "build/virtual-tours/block.json": "fa7a6e3a9b5b1637c23b07ed1967568742ad11291a8184c8137534563a45bec4",
+    "build/virtual-tours/index.asset.php": "f4aacc4c4f667df1cb8509b94b3161aeabd8892fc8f4d965fa28529d4a678c2c",
+    "build/virtual-tours/index.js": "cd1bc7d8b9fe3ef1b309df151fb45eb935db45aa4319a5178dd162ddfc85e17c",
+    "build/virtual-tours/render.php": "1bdbf094488c93a407e8047144bea596f89b6d3c86d63c889cdd720bd6e00b7e",
+    "build/virtual-tours/style-index.css": "f7cad93340f0a08a9f5ddddd0184e672e5905e479dc7474eee2af6057b0124cb",
+    "build/virtual-tours/view.asset.php": "40ed4523737025984dca7ef0a0f78fb2d0d8d516487638b46e509b7f4d342126",
+    "build/virtual-tours/view.css": "0424317a55122b579b828dd8939e1b5ea967b9f68351c8e3be76aa28d772b90e",
+    "build/virtual-tours/view.js": "5cc0374fb0f015cb96df0d86213b93f5795b2206ef05ce666158d0600685b3da",
+    "dirigible-properties.php": "9d265c28d73bd30985c1f19c00ac1500a818f65c92ab7d6eb48a9d43099d484d",
+    "icon.svg": "965e9b5bb99e38eead4d0adaed20c322ea3e54859dfe54c2619f9c72e12108fc",
+    "src/DirigibleProperties.php": "203bc1af0959ac96acb39597985f33158365c01315470083c3582208d57e8776",
+    "src/admin/import-portfolio.php": "a875dff63ebb5fa5a36e91e6611e831934bf1f6c761edfa8125f488bc2fca341",
+    "src/admin/tour-fields.php": "72985cf2e8172be64516aed8e13b087abf85c06bb43e03b328613a261feb89a2",
+    "src/admin/tour-transfer.php": "19176ee153c789ebe96b70bf37fc2a244828094626b1bf14eea05d57948cfb3a",
+    "src/tour-parts.php": "8450a893da2b3d914e8b7babc741aa262789da39b6b95b74281619a87d091a66",
+    "src/tours.php": "a1271b943dc7a0f8366f411abd3c4b6b3c74a8f617918b64259932a4028d35e4"
+  }
+}
