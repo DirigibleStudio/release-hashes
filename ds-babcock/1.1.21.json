@@ -1,0 +1,23 @@
+{
+  "format": "dirigible-hashes-v1",
+  "slug": "ds-babcock",
+  "version": "1.1.21",
+  "repo": "DirigibleStudio/ds-babcock",
+  "tag": "1.1.21",
+  "commit": "16633daa24d28a2e2a75779e61417edff8194fe8",
+  "published_at": "2026-12-08T00:36:20Z",
+  "tree": "1361959fe4d6886f775b9b85bbe5c420f1c6b1802873c8e1f6a12c73b69f5f51",
+  "files": {
+    ".gitattributes": "1a1dbe176bc233b499d35a57db7513f2941c99ab9759f177830c9149be99005b",
+    ".gitignore": "9bf9284209c8733b6e9eea8d187130fcbd9e1ee8f010be59543ea03d10320f4b",
+    "CHANGELOG.md": "e5b8dc9823105da6a44cfd4c8ea62155c090c4f23dfbeae5d5db59dd1a90db2a",
+    "README.md": "6edbfbed1de980fd4235b19a529c84dac43f4f18c0841dbfbc45ce672d8201fc",
+    "ds-babcock.php": "614dcbd8845bb32d4611da50af2bfcb9178614a218559c9e867e49ba6ff37874",
+    "src/BabcockShipping.php": "86b5da467e2022422debfd61033eb23950d097eac2a5a5dcdf3ab2c6ca2f6f9e",
+    "src/schema.json": "5aabe6ebb8d3086825ee72e4904f0b6f941f7ac96410f2a98c595946dad7428a",
+    "src/script.js": "d527981bc3ee23591b02fda90e26e494f8c508bba8925c8b3840072d995e3f05",
+    "src/shipping-data-guard.php": "fed74675c559c2da4741ed22b8e03dd6157bbf5e4f936d3357ece12287d7ef72",
+    "src/shipping.php": "7f61a61d06152ac26b3ae1221cf036132881299d830ff3e70e280eca8a3e8dcd",
+    "src/ups-csv-export.php": "a8533b21afffa1eeddb244f68bb899fa156ad51d7a6a0bb5df47963680b2762c"
+  }
+}
