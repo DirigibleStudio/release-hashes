@@ -1,0 +1,33 @@
+{
+  "format": "dirigible-hashes-v1",
+  "slug": "dirigible-brand-identities",
+  "version": "0.0.2",
+  "repo": "DirigibleStudio/dirigible-brand-identities",
+  "tag": "0.0.2",
+  "commit": "9c447a6ec03810fca37b32ce02eea0b6766b6176",
+  "published_at": "2026-12-10T16:53:50Z",
+  "tree": "b2a4fbc613b697d905ce9cac0f342d0f7f47073098753bd358cdff7015e354dd",
+  "files": {
+    "assets/cards.css": "bf0f0b7d46b3b96132b69e194292d77c13d6afc574f37366ad2caa526a3c0a19",
+    "assets/identity-editor.css": "92940be1a6b9c846cfce4354ad77ad8024e0782e9ba31ebc05e9d88e44e269bf",
+    "assets/identity-editor.js": "42928df4c93d2cda161200bf5c81c3c7e25ca697df3e1b25d70cd6440342a17f",
+    "assets/identity-page.css": "c025620387989cbaaa6c76e15b6d2d4028999fe00b2f1247fce63a7451ddcd9a",
+    "assets/identity-page.js": "0683e1aae8c698ac4e3f5b5529710a53302340523a302430df703c1bcbc9ec3d",
+    "dirigible-brand-identities.php": "1f897c042ce77cfdc7df114a24b970c4e87a1742d78d1f5ad8824ffd6286513e",
+    "icon.svg": "182670c464cecb6ca4572483d981857df4f80d3a56818f3d773c6b06df5fcd96",
+    "src/Blocks.php": "c1f77e9615850d04771282b7daef2a15b8ecb997bb29874a12d5bffe55ad80d2",
+    "src/Editor.php": "7cae19f2678208b29f0b099670e34967789a19363a0b9ed7839777e43f120f93",
+    "src/Identities.php": "99e01a853ae71c2609b00b22cf90584f2a73d2f96666692e0ddcfee7842b1932",
+    "src/IdentityPage.php": "4f71ee8a5184b204983e326c2fadf61ebee44cdcb2f18ee12e6b7ea2d772529a",
+    "src/JsonLd.php": "adea9bd9ad8c32a625af2a333ff67e52b06a82b07951a25077c014726f7cf3b2",
+    "src/ListPage.php": "f88bec2d7b639b476c4b5484ed99e988e7ae6df8456127da37ebde8d274645d2",
+    "src/Search.php": "92dd039b0f709859fe764558cf2db6bf7a48394f7eb8edbebb815fd80d505654",
+    "src/Seo.php": "19055450638a15dfff89b93406a4914319e73e86b1b53dcb31fcc8dba9fff727",
+    "src/blocks/blocks-manifest.php": "0efdfd309dc9d3654c295f8423e076554bc5c6638adf59945e075e2716b83d04",
+    "src/blocks/identities-list/block.json": "a1b166b94bca7e13924ba58a6c684804494e6ca2b1985e96df38572d26513da3",
+    "src/blocks/identities-list/index.js": "0e40166f74d5cfee8a41181a467d2f20fb1ec0682687ca76ac4a5b307a2d0016",
+    "src/blocks/identities-list/render.php": "023b3cfc9e32638d6640c3e1768c9cce454dca0fe5ac68205469def601c33c61",
+    "src/templates/identities-list.php": "9e1cbc0dc141a62921eb31c924d0d596e3fbd46886aebe567c74dfbf8da1bcf9",
+    "src/templates/single-identity.php": "06d5734a789b44b2b0a1e94877228a3300614d6b886dc951e6785333c6cdf7fc"
+  }
+}
