@@ -278,6 +278,12 @@
       "main": "dirigible-websites.php"
     },
     {
+      "repo": "dirigible-studies",
+      "slug": "dirigible-studies",
+      "type": "plugin",
+      "main": "dirigible-studies.php"
+    },
+    {
       "repo": "ds-babcock",
       "slug": "ds-babcock",
       "type": "plugin",
