@@ -56,6 +56,12 @@
       "main": "dirigible-booking.php"
     },
     {
+      "repo": "dirigible-brand-identities",
+      "slug": "dirigible-brand-identities",
+      "type": "plugin",
+      "main": "dirigible-brand-identities.php"
+    },
+    {
       "repo": "dirigible-cards",
       "slug": "dirigible-cards",
       "type": "plugin",
