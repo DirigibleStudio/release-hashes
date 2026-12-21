@@ -1,0 +1,23 @@
+{
+  "format": "dirigible-hashes-v1",
+  "slug": "dirigible-mega-menu",
+  "version": "1.0.45",
+  "repo": "DirigibleStudio/dirigible-mega-menu",
+  "tag": "1.0.45",
+  "commit": "471a15c394fd1fd534a8ce4cb830f437432a53f2",
+  "published_at": "2026-12-21T23:58:20Z",
+  "tree": "29e7d0c4a1da2fc3f7994ad5fd58307138cc0abd0001f7e1a04276e158f0e919",
+  "files": {
+    "dirigible-mega-menu.php": "692f0cf66b47d512262a5c9cf7d32c35debdeb5ae5fd70a80c477afd8b37b804",
+    "dist/editor.js": "c86736ad4a63d5d24fd84a59036537276617d7d852b7cdcb124146cb2d88877f",
+    "dist/script-min.js": "36ad7ef46083d5399687b9f819bf171e945500059c8920c428e770fd816c60b2",
+    "dist/script.js": "2811b57bced25b033025919564c66e232f6e999f5447a8a42b9d2a921b9d1424",
+    "icon.svg": "8eef441a46c3742235d6226ea83a5e65748d94de164b9dfb50ab35bcd79afabe",
+    "src/DirigibleMegaMenu.php": "91a34f4902ddccc92d1c0ef9b153201766cf34bcf03a9639fa9c177a83992e15",
+    "src/customizer.json": "1143bff4bd9c1d5b2b4bbf060bfe506081e18685f4588e0ce6bae26e14884ed9",
+    "src/customizer/settings/entity.json": "1bab62734b13bb21d21fb885895276ddbb118c14ae6252835ff03eee472522b6",
+    "src/post-types/mega-menu/entity.json": "dc33131e12a6df7a8cb2e33c043d1d8cc2f587af1fa86fdce857a6dfa84f0be7",
+    "src/sample-data/fixture.php": "3da5c41739a02c7728f1ad9a8b932f73c4e654634d4ce629185e1abbb8ab3b85",
+    "src/sample-data/wire.php": "ae0287b6dc76b9f6ecd308e6197af1488108f5c57f7adc5aa338f55ac955886c"
+  }
+}
