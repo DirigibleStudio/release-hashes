@@ -1,0 +1,32 @@
+{
+  "format": "dirigible-hashes-v1",
+  "slug": "dirigible-hours",
+  "version": "1.0.34",
+  "repo": "DirigibleStudio/dirigible-hours",
+  "tag": "1.0.34",
+  "commit": "debd3c9bef697fcd349b4a1bc746a77c7ec9c0d3",
+  "published_at": "2026-12-22T19:46:44Z",
+  "tree": "69d247083556096e0df7c097a94b65113217f08104aa98df967465ea650d61c3",
+  "files": {
+    "dirigible-hours.php": "be6af426de19f6e013ffd7b7dc9d12502a9c53d3a82e1ef7d0fa58765c7a5e3f",
+    "icon.svg": "2ce777f7dceb8d15f400ca51e9f0e1fb6e9dbff63a8ab42c9591ec9a425aa572",
+    "src/DirigibleHours.php": "8e2c7e986641c26979476ac4f93113b3e389cc0215390b4d778a8de39af7215e",
+    "src/admin/hours-page.css": "54e7536f031549b11445cfab4468a4ec1b78b9609ebd6c13d5f5ae835e20a875",
+    "src/admin/hours-page.js": "ca8e806f6b8d94b60bd10cbb6331b63cf758bba00fef266be1d9bc3b4e7bbda0",
+    "src/admin/hours-page.php": "02e0d2ebf2c2639ddd3f7b6cf608ddd82772d479edf9c9cd53f7bafa234e01bf",
+    "src/customizer.json": "b78898dcf8ed703ab02ffb1b014bd56c09449a270362a2a0abfabef9d2ea6b98",
+    "src/customizer/settings/entity.json": "e1d1687be609084786f2102b707630c56439535f80c90b00e7a1a9ee90b5fa5f",
+    "src/hours-data.php": "01da3c42b10197bdecc9fd66a86a38b261467b8970426d09ffca471c66ba8941",
+    "src/jsonld/hours-schema.php": "e2a4f94b1ba7219bb7a965fa4445bfedc25e743cf65fabd5e7805a3569f3344b",
+    "src/open-time.php": "bb3bba1778f4cffa3e5881c052c5e1ba74d7d6947602f001b91e5803c1bb7ae0",
+    "src/sample-data/fixture.php": "ba79f79952d82af64ad52d347b5ddc774d70a5457f29e23456fdf1c42da19440",
+    "src/sample-data/wire.php": "336adb91e1223392b5265c13a95737a265f6804fd6f2f527193b1660cdcb394e",
+    "src/sample-hours.php": "02ac3d10823a7b133313ef8fcb7427dc4aa21185bbbe37e1241429ed771a21c7",
+    "src/settings-rest.php": "3717cff81723e70f8a08d03a347d9c3e0c81fb42084a00ad96437802d383d385",
+    "src/settings-transfer.php": "3af2134ef75fffef49cb120eab87176e7a6600f60550c71e41bf472b7091f3df",
+    "src/templates/every-day.php": "4ab6b04edacbf16dbad85922217bc045e41f340e56aace5355a69f2eaff96614",
+    "src/templates/hours-today.php": "f5d5a1fd046ffcd4599a901ae667de6a5afedb69c023e80ddcb03c466600b17b",
+    "src/templates/inline-hours.php": "fbfef48492cda89b481be4db33df7bf3432a62770fb45cdf90ef4ad103256e06",
+    "src/templates/next-open.php": "96dd3319af3dfd74d8dfa0c71925e2bfe3c46c0a4bbc833c5327832e2662ec2c"
+  }
+}
