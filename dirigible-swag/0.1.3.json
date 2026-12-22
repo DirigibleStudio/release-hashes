@@ -1,0 +1,20 @@
+{
+  "format": "dirigible-hashes-v1",
+  "slug": "dirigible-swag",
+  "version": "0.1.3",
+  "repo": "DirigibleStudio/dirigible-swag",
+  "tag": "0.1.3",
+  "commit": "02f98961d9de012be9789c1c7893d3f6bf16d80c",
+  "published_at": "2026-12-22T17:08:12Z",
+  "tree": "44672fb781f23df8b3967fa2105d958a48c713ac5acef75c8c77405b5855ea2f",
+  "files": {
+    "CHANGELOG.md": "036cc927a78dd442761df418c4135ab2deed82ff31aa7d359148b49518d3f90b",
+    "dirigible-swag.php": "43f1ca78498314d2c2c894357cbf2cb6ef84f6f9fe34ab29c02f04e46cdf0f2d",
+    "dist/admin.js": "28f676b3f4383a3fb8298148628a08bf2f744648d49615fba16ba692bc1bc992",
+    "src/Cache.php": "f69451c117cc1a8b4cbbb384346d9f9fbd900c9674ea6d14b8222e34dc0d096f",
+    "src/DirigibleSwag.php": "96fc0a1e84ac7827cff216832caeec04367d7ceba4a560b8d783425a992cd7ed",
+    "src/Logger.php": "f1e87d051ca67ce779c1326bb471f2677349a30b76410c5abfd6cb8055e806bb",
+    "src/Settings.php": "31cad98492ec158fcc4283261494df15fb3425b9e97f60fcf1bae38e2b3adaa8",
+    "src/SoapClient.php": "a255a5b0a3c46f6915ce1dab23c691f6d6b2a0eae5b9faea32afd5fd8a4c3a0e"
+  }
+}
