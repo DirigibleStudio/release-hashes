@@ -1,0 +1,28 @@
+{
+  "format": "dirigible-hashes-v1",
+  "slug": "dirigible-fonts",
+  "version": "0.1.23",
+  "repo": "DirigibleStudio/dirigible-fonts",
+  "tag": "0.1.23",
+  "commit": "fd5e00ae49c7eba4460524358901b314b7a7ef05",
+  "published_at": "2026-12-22T18:03:26Z",
+  "tree": "7c78ecc9918bbf283136e8d8deaa482b817f70243be2e0b67e2c3836f1f24a86",
+  "files": {
+    "build/fonts-admin.css": "45a11bd6ae78d186dcb9725f2d355a53e2d56852bfc16d4148499e117f82c768",
+    "dirigible-fonts.php": "c28230035bffb68af1592580711db4e92daccc5b86f1f93809999cf419289094",
+    "icon.svg": "06a81813aa82c809cf2645df1bad471eeb799485cab9b2070742896cd9b028e0",
+    "src/DirigibleFonts.php": "442f0e387cf8192b5cb404ae6ee81fce2f7b3d46aebdf0234151eb0c391f3344",
+    "src/DirigibleFontsCatalog.php": "484d40ca35c4c4babf8e45bc1c9d533da25be2c4bc06ca510e061fb05abc2d29",
+    "src/DirigibleFontsHost.php": "b8210b78b708b09db7494eb89aa7aeaa458115efadba21f1e97f9b7df1abfa2a",
+    "src/api.php": "6cf7e7813aab96177935b56c9e710c97f9b8d8568024af62ccb27607c93fa18d",
+    "src/catalog/catalog.json": "3d45a15ba72bec33bc00db3f70af0ea97bd8800db17d7c950125f0e130ceee48",
+    "src/catalog/families.json": "a86366071897f473d50da5f783781224020cf3cba028c24db0669b063d492fa0",
+    "src/google-fonts-switch.php": "ad7fa11175e3a26ba8db38a95298063d71a725cf2637647144988b859c2f548f",
+    "src/google-fonts-switch/switch.php": "fef71fe9e0a16263128ff90323e8f311ddf6e695e342ce43ccbebcf54b0c249a",
+    "src/pages/fonts.php": "fc05bdf269473b3983d2fda7645acdee473edd5991dc321b7c83b0ae8f0ea2a8",
+    "src/pages/parts/active.php": "9b1ff69bd0f1857db5ed42d14d9d66f5a42bcc656f2ff71fd5d16e16e90028f9",
+    "src/pages/parts/font-weights.php": "1ccb4ee4a8ed203e1436e35501207412adf6df7795d7db55fe4ab0781e24baac",
+    "src/pages/parts/font.php": "b2d9abe266799fb0692f9ef72d0967c1f2931b228e54509fb6a47b9bfecbe04f",
+    "src/scripts/ds-fonts.js": "b06efd73e50cfff01e431eeef4572f2950eb8ec661f9933e1f4c83479c813fda"
+  }
+}
