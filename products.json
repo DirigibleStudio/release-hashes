@@ -32,6 +32,12 @@
       "main": "dirigible-ai-alt-text.php"
     },
     {
+      "repo": "dirigible-artist",
+      "slug": "dirigible-artist",
+      "type": "plugin",
+      "main": "dirigible-artist.php"
+    },
+    {
       "repo": "dirigible-artworks",
       "slug": "dirigible-artworks",
       "type": "plugin",
