@@ -1,0 +1,19 @@
+{
+  "format": "dirigible-hashes-v1",
+  "slug": "dirigible-decks",
+  "version": "0.0.1",
+  "repo": "DirigibleStudio/dirigible-decks",
+  "tag": "0.0.1",
+  "commit": "f472259b066bda3e51122d677535750f82a35309",
+  "published_at": "2026-12-24T18:36:40Z",
+  "tree": "0756bf1d670d7b2147f61349402e5cee03fb556a16ad05096ff7bc9e30ad9eb4",
+  "files": {
+    "assets/decks-page.css": "b2f99efd40f5200390882e266e439a45d8bd64bd9c5a0f3d0bcda006b459d543",
+    "assets/decks-page.js": "1b69145e3ee86e25eeec2e9ad9593995fb7a9ced53674da73699389f92792e6b",
+    "dirigible-decks.php": "b8a4c4bf9fe0a544ce894cfad3b69274479531b8ff297978b8fe310c413a846e",
+    "icon.svg": "97a31e3fe1a3179543980b3d044251441dc988219985aa00d69a6eefcca49c14",
+    "src/DeckLock.php": "2f30765d5068dc9aa4a5064a64a169a660ff1c7d3d86b5419e2ab1347b04a5b4",
+    "src/Decks.php": "aaf7a6f3ae2e352f86411918f541d475ae10b3e95788e4844e2711c4ca1a15aa",
+    "src/DecksPage.php": "eb23734e36489148005666f8d4644a0d4b9d1986ec1f657d936968b5a6839d14"
+  }
+}
