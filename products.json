@@ -296,6 +296,12 @@
       "main": "dirigible-websites.php"
     },
     {
+      "repo": "dirigible-decks",
+      "slug": "dirigible-decks",
+      "type": "plugin",
+      "main": "dirigible-decks.php"
+    },
+    {
       "repo": "dirigible-studies",
       "slug": "dirigible-studies",
       "type": "plugin",
