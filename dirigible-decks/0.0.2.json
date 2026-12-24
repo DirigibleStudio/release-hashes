@@ -1,0 +1,31 @@
+{
+  "format": "dirigible-hashes-v1",
+  "slug": "dirigible-decks",
+  "version": "0.0.2",
+  "repo": "DirigibleStudio/dirigible-decks",
+  "tag": "0.0.2",
+  "commit": "6e0bc581d92a2bb4158b3054fe8a9c876fdb677b",
+  "published_at": "2026-12-24T19:09:36Z",
+  "tree": "50febd5302bacdc93660501b67e2fe0a56f917aa3ff0bb473734170d32bcf627",
+  "files": {
+    "assets/deck-view.js": "f57da5310e0a98868f3bfb4f3d41632b1feb19cc5b9d5983f1f9c8d7cbddd7ec",
+    "assets/decks-page.css": "409f0aec7d6b5341d6022cd56b3ea0587725d4cfa3a44cd6f70a96311bcb99a4",
+    "assets/decks-page.js": "ce4c3172e873c43886c34f1f7666910dbe9affe10ca7d81ae4cee04bcda80b93",
+    "assets/pdf-deck.js": "8e60d256d030bfb6ed9d94fdf53beea091ee9c42ce8029bb50d114f7bf2e79a7",
+    "assets/pdfjs/LICENSE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "assets/pdfjs/pdf.min.js": "44ec6f011027ee77791386b66c14876a5fc29e20bf0433c07c6726fff7212b72",
+    "assets/pdfjs/pdf.worker.min.js": "bd88805178a26c729db8c0107a5b630cb900ec070f4d8c7529a3e45530afd41d",
+    "assets/slides.html": "018a18040e4d54448202b720e2955cf1055e9a767351229b5fa526fe792d5743",
+    "blocks/deck/block.json": "240060ee96713c786c2ebfc263d9b531feff50a0747842ebe805681b09a17582",
+    "blocks/deck/editor.js": "d4596faffa77a007b63e00a2c09b67a7cc202e057c3d6ccaba7efc745db78ba1",
+    "blocks/deck/render.php": "eb4739527232744f1a622f42d81517a2afa0dc1395a9a33d5a9daf7018ecbf13",
+    "dirigible-decks.php": "02d32db9704708de9d023eda00eab24985634d34aa65bdf53a8fc33c6bae634e",
+    "icon.svg": "97a31e3fe1a3179543980b3d044251441dc988219985aa00d69a6eefcca49c14",
+    "src/DeckBlock.php": "1e0805cf90a3e533fff617971ef8ba80f81a9c135acdeb25acc934ebbf28b7cb",
+    "src/DeckGate.php": "8a193c7509b7ac735ffd970288de3122541c386ed2c3c3ea8f41edadf66f556d",
+    "src/DeckScreen.php": "94e630fee71643d9bc563dfdc1e2f4a9223ccb1c6b2864d49ada744c075c7edf",
+    "src/DeckViews.php": "41d544db2ec3d1905370b6b69c6a8f03aa61f3fe1672f872f7b388185af9d2dd",
+    "src/Decks.php": "14fededf299ed7129b6d2283d9b69ea18642df4c091c05b3795be7007612b19a",
+    "src/DecksPage.php": "8cf4ec489c14cf5b4bf25e384182988d36b162ed571c3ff0be086d699a7a3db9"
+  }
+}
