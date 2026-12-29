@@ -320,6 +320,12 @@
       "main": "ds-dehumidifiers.php"
     },
     {
+      "repo": "ginnys-blocks",
+      "slug": "ginnys-blocks",
+      "type": "plugin",
+      "main": "ginnys-blocks.php"
+    },
+    {
       "repo": "nimblocks",
       "slug": "nimblocks",
       "type": "plugin",
