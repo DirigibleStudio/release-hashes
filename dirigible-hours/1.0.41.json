@@ -1,0 +1,32 @@
+{
+  "format": "dirigible-hashes-v1",
+  "slug": "dirigible-hours",
+  "version": "1.0.41",
+  "repo": "DirigibleStudio/dirigible-hours",
+  "tag": "1.0.41",
+  "commit": "124d725143e5408806a7f3b3f8dc08930f124377",
+  "published_at": "2026-12-30T17:59:58Z",
+  "tree": "dba7b0aa970088f612d6db45c66e845edc2c1c8987f3a500b8f0da6570e1ad8f",
+  "files": {
+    "dirigible-hours.php": "0c79d34a7af0b112344c56da918cf245a0c032e4e283d97f4e5c8db63a757a58",
+    "icon.svg": "2ce777f7dceb8d15f400ca51e9f0e1fb6e9dbff63a8ab42c9591ec9a425aa572",
+    "src/DirigibleHours.php": "8e2c7e986641c26979476ac4f93113b3e389cc0215390b4d778a8de39af7215e",
+    "src/admin/hours-page.css": "589317f1745981f0eb8ebc4467ef1c793f41385807b02abfb1d764a7089c859e",
+    "src/admin/hours-page.js": "1b22a85fcbd6bb4f13e2a0991ded90ce9d7f3014296770bff95fa35c23f9a556",
+    "src/admin/hours-page.php": "5a282188452191ba1323909d6d533a2d79b254685e4b7fbbac131924d4a2abbe",
+    "src/customizer.json": "016b8991553c9c771264e9fb782d605b0133b365ae990cdff75ca3fe9aa124a5",
+    "src/customizer/settings/entity.json": "e1d1687be609084786f2102b707630c56439535f80c90b00e7a1a9ee90b5fa5f",
+    "src/hours-data.php": "82b21fe93f8251310bfe43eb20f8ddb2281a616e30f66ec2196bea688fd06511",
+    "src/jsonld/hours-schema.php": "e2a4f94b1ba7219bb7a965fa4445bfedc25e743cf65fabd5e7805a3569f3344b",
+    "src/open-time.php": "fe9fe3a41cf66f3652794c1b8e480bfc7cd41df57dc0fa1ac10d65a7f0dd2923",
+    "src/sample-data/fixture.php": "b4b3ec481f9fed21904f64ddc14f6d31ece6c4f0848c6748ca37bbe912333bbe",
+    "src/sample-data/wire.php": "336adb91e1223392b5265c13a95737a265f6804fd6f2f527193b1660cdcb394e",
+    "src/sample-hours.php": "02ac3d10823a7b133313ef8fcb7427dc4aa21185bbbe37e1241429ed771a21c7",
+    "src/settings-rest.php": "3717cff81723e70f8a08d03a347d9c3e0c81fb42084a00ad96437802d383d385",
+    "src/settings-transfer.php": "3af2134ef75fffef49cb120eab87176e7a6600f60550c71e41bf472b7091f3df",
+    "src/templates/every-day.php": "41270470f44b5cf67eb6c520da7c87537da491a2a054817db33a616d0aa9bfae",
+    "src/templates/hours-today.php": "f5d5a1fd046ffcd4599a901ae667de6a5afedb69c023e80ddcb03c466600b17b",
+    "src/templates/inline-hours.php": "bcbe6a4e0a8599403bd7343120a6c9b1e73540fe5a1176e3697add345ef8963c",
+    "src/templates/next-open.php": "96dd3319af3dfd74d8dfa0c71925e2bfe3c46c0a4bbc833c5327832e2662ec2c"
+  }
+}
