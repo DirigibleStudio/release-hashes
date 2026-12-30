@@ -1,0 +1,21 @@
+{
+  "format": "dirigible-hashes-v1",
+  "slug": "dirigible-footer",
+  "version": "0.0.31",
+  "repo": "DirigibleStudio/dirigible-footer",
+  "tag": "0.0.31",
+  "commit": "143c57e61ea006c913e89ff708235ff2fbbc707b",
+  "published_at": "2026-12-30T14:13:17Z",
+  "tree": "34200784a9c918a8121314b786069c43560b3cc3040c1ce3b1a4cf536236cacf",
+  "files": {
+    "dirigible-footer.php": "9e4b6cb5b4b1ca300e38f2251042c9de3f46ffb84a8623afc7b6d95f0f43fc88",
+    "icon.svg": "600c5c99062daf8b9386b99db4847529360e3f6d2b726bd7b596f61bee5d918a",
+    "src/DirigibleFooter.php": "a6dd977bd14d5c2fa0d835fd49f592d26c686326d3deb49cc12a4474871cf58d",
+    "src/customizer.json": "d1910849b46d066cfadd3891c59111fbd1571cdaac6df167d879fa44149d0740",
+    "src/customizer/freeform-footer/entity.json": "1131ea36367a045e33056f6a6facbb455f837f5f3240ed2dcbb7ffc9a340ea0b",
+    "src/post-types/footer/entity.json": "4ac32b26e3e81edbf71f7fea9385a713d460642915d25887ad489c1d737ad4f0",
+    "src/sample-data/fixture.php": "27af5dd4468c979303d06ced104da4d39fd41695e088093471d09fbd9596aacc",
+    "src/sample-data/wire.php": "f76899dcf50efe9d6772b05706f68ec06092f876dd66308b9ba441c2e8877a6c",
+    "src/settings-rest.php": "79fb3bac13527dcd13139ba37aa7d1ce591fbb5322eb8ec01d49e181a79a08f6"
+  }
+}
