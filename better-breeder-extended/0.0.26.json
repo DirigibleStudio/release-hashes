@@ -1,0 +1,30 @@
+{
+  "format": "dirigible-hashes-v1",
+  "slug": "better-breeder-extended",
+  "version": "0.0.26",
+  "repo": "DirigibleStudio/better-breeder-extended",
+  "tag": "0.0.26",
+  "commit": "64c42b3999b7fb56a86027824ba27fb497855ff8",
+  "published_at": "2026-12-30T09:29:07Z",
+  "tree": "73b3e81cefe079ccb9994034a51051a297a1624838dc68e50af3ea61b28b3570",
+  "files": {
+    "CHANGELOG.md": "5c0134790b98cf8804427ec176b9c522e7f4ab9955e1d6ebf00eebe440d42476",
+    "assets/pedigree/OFL.txt": "15738195867e15e9867b22b6cb0d4ea1c5ff4f62f407c356132b56b847f89423",
+    "assets/pedigree/cinzel-600.woff2": "dee72e64d03e67b4deab4d6c510bce89e2a47440fd28c8cfd986d21c138c3c39",
+    "assets/pedigree/eb-garamond-400.woff2": "1e8b52853f516b461b2af5e95f32956735fb7fbdad81cc9d12ede8c50b4789ed",
+    "assets/pedigree/eb-garamond-600.woff2": "97a4f030dd9d90e554d726f99b060cb989382cee04d35941681970d80f8b7326",
+    "assets/pedigree/eb-garamond-italic-400.woff2": "3384d9d4f42cb14eba7deb65bfbd9daeeb59e3eef5e254e7719dd3245369b538",
+    "assets/pedigree/great-vibes.woff2": "5786b465d14ebdc022fe2742a24d33a1c3754154e2910ad35bb602ba35f7c55c",
+    "assets/pedigree/paper.webp": "a14a24d5de1990974aa991ba057383568e3777fbfed6604a6ea409e01087cb83",
+    "better-breeder-extended.php": "14560a7557cc10517ccfdc6231c316533e7a80d175810805e0bbdba30bcf35a9",
+    "dist/form-preview.svg": "9b5566557ef8c81da9e9c941f158f31411097df8db486174163758961aa96afe",
+    "dist/view-min.js": "2e2734a008137d4b4ae7145c4bc54ad8061b35f759a941a5e325648247ac6eed",
+    "src/BetterBreederExtended.php": "99187abd765c7ce2df4208e826a4f28be5f4a7f764bb539359a90c06cf2812c7",
+    "src/gforms.php": "e3afb9c123cd7db214bcab39e43791318526d30664c1e40206fbcb1341d6f891",
+    "src/helpers.php": "bfec844357e6e0a3ffe60534d31fc3d138d3f2f2ec329d82b3b248d732b59a82",
+    "src/pedigree-print.php": "d33bdf5cdafe95441ca735b6557291cb9a80133cca494cfe31383b2dfd56b5c2",
+    "src/templates/pedigree-print.php": "471915706eb15837b2b11c05126a83c962fe29cc0b9cbd5c81608f408e701249",
+    "src/templates/single-pedigree.php": "5a256f604de7735deb741b92bef720bc32e8506676ea05d1da79f31ebab92717",
+    "src/view.js": "40e5e60a457bb9b01989ea6d4ad211f18e33e22f36f9040d050860cf6aa6e79d"
+  }
+}
