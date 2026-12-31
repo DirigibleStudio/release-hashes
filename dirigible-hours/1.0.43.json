@@ -1,0 +1,33 @@
+{
+  "format": "dirigible-hashes-v1",
+  "slug": "dirigible-hours",
+  "version": "1.0.43",
+  "repo": "DirigibleStudio/dirigible-hours",
+  "tag": "1.0.43",
+  "commit": "fa21ff8f130822eac6bdda19ead3deee1870aa44",
+  "published_at": "2026-12-31T16:43:43Z",
+  "tree": "a7210173061d8449537e241e9b81dbe86c05e161003b593133f36b4883d0f49b",
+  "files": {
+    "dirigible-hours.php": "7ad9b4bc0189426036b95b092cc0546093be50d21018b45bf0c414649f429b3d",
+    "icon.svg": "2ce777f7dceb8d15f400ca51e9f0e1fb6e9dbff63a8ab42c9591ec9a425aa572",
+    "src/DirigibleHours.php": "e581fb6eb06eaaf893307175f79ee99f1ec2f36a34419854302fedf30a9e8f30",
+    "src/admin/hours-page.css": "98b0135e7aea0749fa90dc152b95732a3ab0c9af68bce203a9589192d6d7e44c",
+    "src/admin/hours-page.js": "1b22a85fcbd6bb4f13e2a0991ded90ce9d7f3014296770bff95fa35c23f9a556",
+    "src/admin/hours-page.php": "20cb3d566118bb38bc8ed402a76970e783ae87cc256a57d2b00c01b04546123b",
+    "src/customizer.json": "016b8991553c9c771264e9fb782d605b0133b365ae990cdff75ca3fe9aa124a5",
+    "src/customizer/settings/entity.json": "e1d1687be609084786f2102b707630c56439535f80c90b00e7a1a9ee90b5fa5f",
+    "src/hours-data.php": "274d6bd3b782d0ab9de7e01383f611319745f226f6588635e68816b0bd6b6579",
+    "src/hours-rest.php": "5dc268d42647fd5339171ca63350ca2d4e672541ddf9f59a601a9a690d48bd6d",
+    "src/jsonld/hours-schema.php": "e2a4f94b1ba7219bb7a965fa4445bfedc25e743cf65fabd5e7805a3569f3344b",
+    "src/open-time.php": "0d3e1c691570b0dab2d74f331f697fa201dcef2ecc2679f78caee7b36bf396fc",
+    "src/sample-data/fixture.php": "b4b3ec481f9fed21904f64ddc14f6d31ece6c4f0848c6748ca37bbe912333bbe",
+    "src/sample-data/wire.php": "336adb91e1223392b5265c13a95737a265f6804fd6f2f527193b1660cdcb394e",
+    "src/sample-hours.php": "02ac3d10823a7b133313ef8fcb7427dc4aa21185bbbe37e1241429ed771a21c7",
+    "src/settings-rest.php": "3cafbee75c68bb486b762b35a8b1faece24f83268da0a177620bc17e6878ee22",
+    "src/settings-transfer.php": "3af2134ef75fffef49cb120eab87176e7a6600f60550c71e41bf472b7091f3df",
+    "src/templates/every-day.php": "41270470f44b5cf67eb6c520da7c87537da491a2a054817db33a616d0aa9bfae",
+    "src/templates/hours-today.php": "f5d5a1fd046ffcd4599a901ae667de6a5afedb69c023e80ddcb03c466600b17b",
+    "src/templates/inline-hours.php": "bcbe6a4e0a8599403bd7343120a6c9b1e73540fe5a1176e3697add345ef8963c",
+    "src/templates/next-open.php": "96dd3319af3dfd74d8dfa0c71925e2bfe3c46c0a4bbc833c5327832e2662ec2c"
+  }
+}
